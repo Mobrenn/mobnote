@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOB Not - Notlarım</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigasyon Çubuğu -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MOB Not</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Ana Sayfa</a></li>
+                <li><a href="index.html#features">Özellikler</a></li>
+                <li><a href="index.html#contact">İletişim</a></li>
+                <li><a href="#" onclick="logout()">Çıkış Yap</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Notlar Bölümü -->
+    <section id="notes" class="notes-section">
+        <div class="container">
+            <h2>Notların, Arkadaşın! 📝</h2>
+            <div class="note-input">
+                <textarea id="note-content" placeholder="Yeni bir not ekle..."></textarea>
+                <button onclick="addNote()">Not Ekle</button>
+            </div>
+            <ul id="note-list" class="note-list"></ul>
+            <button class="logout-btn" onclick="logout()">Çıkış Yap</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MOB Not. Tüm hakları saklıdır.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
